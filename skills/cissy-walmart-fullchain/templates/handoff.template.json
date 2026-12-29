@@ -1,0 +1,14 @@
+{
+  "from_skill": "walmart-fullchain",
+  "to_skill": "walmart-fullchain",
+  "product_id": "",
+  "category": "",
+  "node_id": "",
+  "status": "BLOCKED",
+  "artifacts": [],
+  "evidence": [],
+  "blocking_reasons": [
+    "replace after evidence is collected"
+  ],
+  "next_action": "fill handoff before routing"
+}

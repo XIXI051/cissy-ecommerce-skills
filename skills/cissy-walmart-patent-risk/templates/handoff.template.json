@@ -1,0 +1,14 @@
+{
+  "from_skill": "walmart-patent-risk",
+  "to_skill": "walmart-keywords",
+  "product_id": "",
+  "category": "",
+  "node_id": "",
+  "status": "BLOCKED",
+  "artifacts": [],
+  "evidence": [],
+  "blocking_reasons": [
+    "replace after evidence is collected"
+  ],
+  "next_action": "fill handoff before routing"
+}
