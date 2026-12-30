@@ -1,9 +1,9 @@
 # Cissy E-commerce Skills
 
-面向跨境电商卖家的一套 AI Agent 技能（Skills），覆盖 Amazon、Walmart 与全球消费者偏好分析的
+面向跨境电商卖家的一套 AI Agent 技能（Skills），覆盖 Amazon、Walmart、全球消费者偏好分析与爆品雷达的
 选品、市场分析、关键词、Listing、图片、广告、利润测算、供应链、VOC 监控与专利风险筛查。
 
-共 31 个 Skill。每个 Skill 位于 `skills/<slug>/SKILL.md`，可被支持 `SKILL.md` 规范的 Agent 加载。
+共 32 个 Skill。每个 Skill 位于 `skills/<slug>/SKILL.md`，可被支持 `SKILL.md` 规范的 Agent 加载。
 
 ## 安装
 
@@ -63,6 +63,12 @@ npx skills add XIXI051/cissy-ecommerce-skills
 | Slug | 名称 | 版本 | 摘要 |
 |---|---|---|---|
 | `cissy-global-consumer-preference-analysis` | Cissy·全球消费者偏好分析 | 1.0.0 | 用 Sorftime MCP 做单品全球消费者偏好分析：覆盖亚马逊八站与 Shopee 三国，定位类目竞品、抽取属性/价格段/场景/新兴特征，输出分站点开品建议与跨站新品布局报告。 |
+
+## 爆品雷达（1）
+
+| Slug | 名称 | 版本 | 摘要 |
+|---|---|---|---|
+| `cissy-baopin-radar` | Cissy·跨境爆品雷达 | 4.3.0 | 基于 Sorftime MCP 的跨境爆品选品闭环：Amazon 市场发现、1688 找货、按词证据门、规格与供应商合格门、三档利润、专利门与 Go/No-Go 决策。 |
 
 ## 目录结构
 
