@@ -1,16 +1,18 @@
 # Cissy E-commerce Skills
 
-面向跨境电商卖家的一套 AI Agent 技能（Skills），覆盖 Amazon、Walmart 与 Shopee 等市场的
+面向跨境电商卖家的一套 AI Agent 技能（Skills），覆盖 Amazon、Walmart 与全球消费者偏好分析的
 选品、市场分析、关键词、Listing、图片、广告、利润测算、供应链、VOC 监控与专利风险筛查。
 
 共 31 个 Skill。每个 Skill 位于 `skills/<slug>/SKILL.md`，可被支持 `SKILL.md` 规范的 Agent 加载。
 
 ## 安装
 
-通过 skills.sh（将 `<owner>` 替换为仓库归属者）：
+仓库地址：https://github.com/XIXI051/cissy-ecommerce-skills
+
+通过 skills.sh 安装：
 
 ```bash
-npx skills add <owner>/cissy-ecommerce-skills
+npx skills add XIXI051/cissy-ecommerce-skills
 ```
 
 部分 Skill 依赖 Sorftime MCP 数据服务；使用前请在官方入口 `https://open.sorftime.com/` 配置访问凭证（Account-SK），
