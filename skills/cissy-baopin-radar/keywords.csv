@@ -1,0 +1,107 @@
+supply_keyword,market_keyword,category,priority,enabled,supply_match_terms,supply_exclude_terms,market_match_terms,market_exclude_terms,supply_search_keyword
+瑜伽垫,yoga mat,Sports & Outdoors,1,true,瑜伽垫,瑜伽铺巾|铺巾|瑜伽毯|瑜伽包|肩包|垫包,yoga mat,towel|bag
+瑜伽裤,yoga pants,Clothing Shoes & Jewelry,1,true,瑜伽裤,瑜伽垫|瑜伽上衣,yoga pants|yoga leggings,towel|bag
+宠物指甲剪,pet nail clippers,Pet Supplies,1,true,指甲剪|指甲钳,人用|美甲,nail clipper|nail trimmer,human|toe
+宠物饮水机,pet water fountain,Pet Supplies,1,true,宠物饮水机|宠物饮水器|喂水器|饮水器,人用,water fountain|water dispenser|waterer,cat litter
+宠物窝,pet bed,Pet Supplies,1,true,宠物窝|狗窝|猫窝|宠物床|宠物垫,,pet bed|dog bed|cat bed,bed cover,狗窝
+猫咪抓板,cat scratching board,Pet Supplies,1,true,猫抓板|猫咪抓板|猫抓垫|磨爪,猫爬架|猫树|猫砂,cat scratching board|cat scratcher|scratching pad|scratching post,litter,猫抓板
+狗项圈,dog collar,Pet Supplies,1,true,狗项圈|狗狗项圈|宠物项圈|脖圈,伊丽莎白|防舔|头套,dog collar|collar for dogs|pet collar,flea
+厨房收纳盒,kitchen storage box,Home & Kitchen,1,true,厨房收纳盒|收纳盒|储物盒|保鲜盒,泡沫箱|快递箱|鸡蛋盒,storage container|storage box|food storage|storage bins,lunch bag|cooler
+厨房置物架,kitchen organizer rack,Home & Kitchen,1,true,厨房置物架|碗碟架|碗盘架|调料架|置物架|收纳架,浴室|卫生间|鞋架,kitchen organizer|spice rack|dish rack|storage rack|organizer shelf,bathroom|shoe
+砧板,cutting board,Home & Kitchen,1,true,砧板|菜板|案板,宠物|猫,cutting board|chopping board,pet
+保鲜盒,food storage container,Home & Kitchen,1,true,保鲜盒|食物收纳盒|食品收纳盒|密封盒,泡沫箱|快递箱|海鲜箱|鸡蛋盒,food storage container|storage container|meal prep container,lunch bag|cooler
+咖啡杯,coffee mug,Home & Kitchen,1,true,咖啡杯|马克杯|浓缩杯,纸杯|一次性,coffee mug|espresso cup|coffee cup,paper|disposable
+保温杯,insulated water bottle,Home & Kitchen,1,true,保温杯|水杯|随行杯,纸杯|一次性,insulated water bottle|water bottle|travel mug,paper|disposable
+车载手机支架,car phone mount,Automotive,1,true,车载手机支架|手机支架|车支架,桌面|家用,car phone mount|phone holder for car|car mount,bike|desk
+车载充电器,car charger,Automotive,1,true,车载充电器|车充,充电宝|家用,car charger|car adapter,travel charger|wall charger|gan charger
+行车记录仪,dash cam,Automotive,1,true,行车记录仪|记录仪|dashcam|dash cam,玩具|模型,dash cam|dashcam,toy
+露营灯,camping lantern,Sports & Outdoors,1,true,露营灯|野营灯|营地灯,帐篷|头灯,camping lantern|camping light|lantern,tent
+帐篷,camping tent,Sports & Outdoors,1,true,帐篷,帐篷灯|帐篷杆|配件|治具|宠物|猫|狗,camping tent|tent,bench|tent light,户外帐篷
+睡袋,sleeping bag,Sports & Outdoors,1,true,睡袋,猫|狗|宠物|猫咪,sleeping bag,pet
+折叠椅,folding chair,Sports & Outdoors,1,true,折叠椅,椅子配件|椅套,folding chair|foldable chair,chair cover
+电动牙刷,electric toothbrush,Beauty & Personal Care,2,true
+冲牙器,water flosser,Beauty & Personal Care,2,true
+卷发棒,curling iron,Beauty & Personal Care,2,true
+化妆镜,makeup mirror,Beauty & Personal Care,2,true
+化妆刷,makeup brush,Beauty & Personal Care,2,true
+美妆蛋,makeup sponge,Beauty & Personal Care,2,true
+蓝牙耳机,bluetooth earbuds,Electronics,2,true
+蓝牙音箱,bluetooth speaker,Electronics,2,true
+手机壳,phone case,Electronics,2,true
+数据线,charging cable,Electronics,2,true
+充电宝,power bank,Electronics,2,true
+无线充电器,wireless charger,Electronics,2,true
+台灯,table lamp,Home & Kitchen,2,true
+落地灯,floor lamp,Home & Kitchen,2,true
+氛围灯,ambient light,Home & Kitchen,2,true
+灯泡,light bulb,Home & Kitchen,2,true
+插排,power strip,Electronics,2,true
+办公椅,office chair,Home & Kitchen,2,true
+电脑支架,laptop stand,Office Products,2,true
+显示器支架,monitor stand,Office Products,2,true
+机械键盘,mechanical keyboard,Electronics,2,true
+鼠标垫,mouse pad,Office Products,2,true
+人体工学腰靠,lumbar support pillow,Office Products,2,true,腰靠|护腰|腰枕,,lumbar support pillow,chair,腰靠
+行李箱,suitcase,Luggage & Travel Gear,2,true
+双肩包,backpack,Luggage & Travel Gear,2,true
+钱包,wallet,Luggage & Travel Gear,2,true
+斜挎包,crossbody bag,Luggage & Travel Gear,2,true
+手表,wrist watch,Clothing Shoes & Jewelry,2,true,手表|腕表,机芯|配件|摇表器|表带,wrist watch,smartwatch,手表男
+首饰收纳盒,jewelry organizer box,Clothing Shoes & Jewelry,2,true
+耳环,earrings,Clothing Shoes & Jewelry,2,true
+项链,necklace,Clothing Shoes & Jewelry,2,true
+戒指,ring,Clothing Shoes & Jewelry,2,true
+太阳镜,sunglasses,Clothing Shoes & Jewelry,2,true
+运动水壶,sports water bottle,Sports & Outdoors,2,true
+跑步机,treadmill,Sports & Outdoors,2,true
+筋膜枪,massage gun,Health & Household,2,true
+哑铃,dumbbells,Sports & Outdoors,2,true
+弹力带,resistance bands,Sports & Outdoors,2,true
+跳绳,jump rope,Sports & Outdoors,2,true
+瑜伽砖,yoga block,Sports & Outdoors,2,true
+露营炊具,camping cookware,Sports & Outdoors,3,true
+烧烤架,grill,Home & Kitchen,3,true
+钓鱼竿,fishing rod,Sports & Outdoors,3,true
+泳镜,swimming goggles,Sports & Outdoors,3,true
+泳衣,swimsuit,Clothing Shoes & Jewelry,3,true
+儿童玩具,kids toys,Toys & Games,3,true
+积木,building blocks,Toys & Games,3,true
+遥控车,remote control car,Toys & Games,3,true
+娃娃,plush doll,Toys & Games,3,true,娃娃|毛绒玩具,,plush doll,dollhouse,毛绒玩具
+拼图,jigsaw puzzle,Toys & Games,3,true
+婴儿推车,baby stroller,Baby,3,true
+安全座椅,car seat,Baby,3,true
+尿不湿收纳,diaper caddy,Baby,3,true,尿布收纳|尿不湿收纳|婴儿收纳,,diaper caddy|diaper organizer,,尿布收纳
+婴儿监视器,baby monitor,Baby,3,true
+血压计,blood pressure monitor,Health & Household,3,true
+体温枪,infrared thermometer,Health & Household,3,true
+按摩仪,massager,Health & Household,3,true
+颈枕,neck pillow,Health & Household,3,true
+眼罩,sleep mask,Health & Household,3,true
+香薰机,essential oil diffuser,Home & Kitchen,3,true
+香薰蜡烛,scented candle,Home & Kitchen,3,true
+桌面收纳,desktop organizer,Office Products,3,true
+鞋架,shoe rack,Home & Kitchen,3,true
+衣架,clothes hanger,Home & Kitchen,3,true
+除湿盒,moisture absorber,Home & Kitchen,3,true,除湿盒|干燥剂|吸湿盒,,moisture absorber|dehumidifier,,除湿盒
+收纳箱,storage bin,Home & Kitchen,3,true
+拖把,mop,Home & Kitchen,3,true
+扫地机器人配件,robot vacuum accessories,Home & Kitchen,3,true
+空气净化器滤芯,air purifier filter,Home & Kitchen,3,true
+加湿器,humidifier,Home & Kitchen,3,true
+电风扇,electric fan,Home & Kitchen,3,true
+取暖器,space heater,Home & Kitchen,3,true
+电热水壶,electric kettle,Home & Kitchen,3,true
+咖啡机,coffee maker,Home & Kitchen,3,true
+空气炸锅,air fryer,Home & Kitchen,3,true
+面条机,pasta maker,Home & Kitchen,3,true
+早餐机,breakfast sandwich maker,Home & Kitchen,3,true
+理发器,hair clipper,Beauty & Personal Care,3,true
+剃须刀,electric shaver,Beauty & Personal Care,3,true
+吹风机,hair dryer,Beauty & Personal Care,3,true
+指甲刀套装,nail clipper set,Beauty & Personal Care,3,true
+健身手套,workout gloves,Sports & Outdoors,3,true
+护膝,knee brace,Sports & Outdoors,3,true
+骑行手套,cycling gloves,Sports & Outdoors,3,true
+雨伞,umbrella,Clothing Shoes & Jewelry,3,true
+便携榨汁杯,portable blender,Home & Kitchen,3,true,榨汁杯|便携榨汁,,portable blender|blender cup,,便携榨汁杯
