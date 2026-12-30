@@ -246,5 +246,13 @@
     "summary": "用 Sorftime MCP 做单品全球消费者偏好分析：覆盖亚马逊八站与 Shopee 三国，定位类目竞品、抽取属性/价格段/场景/新兴特征，输出分站点开品建议与跨站新品布局报告。",
     "source": "preference",
     "dir": "cissy-global-consumer-preference-analysis"
+  },
+  {
+    "slug": "cissy-baopin-radar",
+    "displayName": "Cissy·跨境爆品雷达",
+    "version": "4.3.0",
+    "summary": "基于 Sorftime MCP 的跨境爆品选品闭环：Amazon 市场发现、1688 找货、按词证据门、规格与供应商合格门、三档利润、专利门与 Go/No-Go 决策。",
+    "source": "radar",
+    "dir": "cissy-baopin-radar"
   }
 ]
